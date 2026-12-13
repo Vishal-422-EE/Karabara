@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karabara – our village</title>
-<meta name="description" content="Karabara, a village in Odisha, India.">
+<title>Karabara – a village by the Mahanadi</title>
+<meta name="description" content="Karabara, a village in Odisha, India, on the banks of the Mahanadi river.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --sky: #2f4a7a;      /* monsoon sky */
-    --paddy: #3f7d3a;    /* rice fields */
-    --turmeric: #e3a41f; /* festival yellow */
+    --river: #2f4a7a;
+    --paddy: #3f7d3a;
+    --turmeric: #e3a41f;
     --paper: #fbfaf6;
     --ink: #1d2430;
   }
@@ -19,22 +19,28 @@
   body { font-family: "Source Serif 4", Georgia, serif; color: var(--ink); background: var(--paper); line-height: 1.7; font-size: 1.1rem; }
   h1, h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.1; }
 
-  /* Hero: replace the drawn sky and fields with a real photo later */
   .hero {
-    min-height: 85vh; display: flex; flex-direction: column; justify-content: flex-end;
+    min-height: 88vh; display: flex; flex-direction: column; justify-content: flex-end;
     padding: 2rem clamp(1.25rem, 5vw, 4rem) 3rem; color: #fff;
-    background: linear-gradient(to bottom, var(--sky) 0%, #5d7fb0 55%, var(--paddy) 55%, #2c5a28 100%);
-    /* With a photo:  background: url("village.jpg") center/cover;  */
+    background:
+      linear-gradient(to bottom, rgba(10,20,35,.05) 30%, rgba(10,20,35,.72) 100%),
+      url("mahanadi.jpg") center / cover no-repeat;
   }
   .hero h1 { font-size: clamp(3.5rem, 14vw, 10rem); font-weight: 800; letter-spacing: -0.03em; }
   .hero p { font-size: clamp(1.1rem, 2.5vw, 1.4rem); max-width: 34ch; margin-top: .5rem; }
 
   main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  section + section { margin-top: 3rem; }
+  section + section { margin-top: 3.5rem; }
   h2 { font-size: 2rem; font-weight: 800; margin-bottom: .75rem; color: var(--paddy); }
   h2::after { content: ""; display: block; width: 3rem; height: .3rem; background: var(--turmeric); margin-top: .4rem; }
-  ul { padding-left: 1.2rem; }
-  li + li { margin-top: .4rem; }
+  p + p { margin-top: 1rem; }
+
+  figure { margin-top: 1.5rem; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 12px; }
+  figcaption { font-size: .95rem; color: #5a6475; margin-top: .5rem; }
+
+  .map { width: 100%; height: 320px; border: 0; border-radius: 12px; margin-top: 1rem; }
+  a { color: var(--river); }
   footer { text-align: center; padding: 2rem 1rem; background: var(--ink); color: #cfd6e0; font-size: .95rem; }
 </style>
 </head>
@@ -42,37 +48,44 @@
 
 <header class="hero">
   <h1>Karabara</h1>
-  <p>A village in Odisha, India. [Write one line about what makes Karabara special.]</p>
+  <p>A village in Odisha, beside the Mahanadi river.</p>
 </header>
 
 <main>
   <section>
     <h2>About the village</h2>
-    <p>[Write a few sentences here: where Karabara is, how many people live here, what most families do for work, and what life feels like day to day.]</p>
+    <p>Karabara is a beautiful village in Odisha, India, close to the Mahanadi, one of the great rivers of the region. Families live on both sides of the village bandha, the raised embankment that runs through it.</p>
+    <p>The village has its own school, and for many of us it is a place we return to, to see grandparents and family.</p>
   </section>
 
   <section>
-    <h2>Places to see</h2>
-    <ul>
-      <li>[A temple, pond, school, or market, and one line about it]</li>
-      <li>[Another place]</li>
-      <li>[Another place]</li>
-    </ul>
+    <h2>Life in Karabara</h2>
+    <figure>
+      <img src="street.jpg" alt="A tree-lined village road in Karabara with shops, a parked truck and a painted wall" loading="lazy">
+      <figcaption>A main road in the village, shaded by trees.</figcaption>
+    </figure>
   </section>
 
   <section>
-    <h2>Festivals</h2>
-    <p>[Which festivals does the village celebrate, and how?]</p>
+    <h2>The Mahanadi</h2>
+    <p>The river is what makes Karabara special. On a clear day, the water stretches wide and calm, with blue hills in the distance.</p>
+    <figure>
+      <img src="mahanadi.jpg" alt="The wide Mahanadi river under a blue sky with hills on the horizon" loading="lazy">
+      <figcaption>The Mahanadi, seen from the village bank.</figcaption>
+    </figure>
   </section>
 
   <section>
-    <h2>How to reach</h2>
-    <p>[Nearest town, railway station, and how far it is from Bhubaneswar or another big city.]</p>
+    <h2>Find Karabara</h2>
+    <iframe class="map" title="Map of Karabara"
+      src="https://maps.google.com/maps?q=20.3406607,85.3315507&z=14&output=embed"
+      loading="lazy"></iframe>
+    <p style="margin-top:.75rem;"><a href="https://maps.app.goo.gl/U5xAQpx15mjwdaUp9">Open in Google Maps</a></p>
   </section>
 </main>
 
 <footer>
-  Made with love by the people of Karabara.
+  Made with love for Karabara.
 </footer>
 
 </body>
